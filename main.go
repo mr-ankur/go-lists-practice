@@ -10,4 +10,10 @@ func main() {
 	fmt.Println(hobbies[0])
 
 	fmt.Println(hobbies[1:3])
+
+	featuredHobbies := hobbies[:2]
+	// highlightedHobbies := hobbies[0:2]
+
+	fmt.Println(featuredHobbies)
+	// fmt.Println(highlightedHobbies)
 }
