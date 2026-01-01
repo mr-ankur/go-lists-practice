@@ -2,19 +2,35 @@ package main
 
 import "fmt"
 
-func main() {
-	hobbies := []string{"Cricket", "Music"}
-
-	fmt.Println(hobbies)
-
-	hobbies[1] = "Travelling"
-
-	fmt.Println(hobbies)
-
-	hobbies = append(hobbies, "Music")
-
-	fmt.Println(hobbies)
+type Product struct {
+	id    string
+	title string
+	price float64
 }
+
+func main() {
+	products := []Product{{id: "1", title: "Shirt", price: 399.0}, {id: "2", title: "Hat", price: 199.0}}
+
+	fmt.Println(products[0].title, products[1].title)
+
+	products = append(products, Product{id: "3", title: "Watch", price: 99.0})
+
+	fmt.Println(products[0].title, products[1].title, products[2].title)
+}
+
+// func main() {
+// 	hobbies := []string{"Cricket", "Music"}
+
+// 	fmt.Println(hobbies)
+
+// 	hobbies[1] = "Travelling"
+
+// 	fmt.Println(hobbies)
+
+// 	hobbies = append(hobbies, "Music")
+
+// 	fmt.Println(hobbies)
+// }
 
 // func main() {
 // 	hobbies := [3]string{"Cricket", "Music", "Travelling"}
