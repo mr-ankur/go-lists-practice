@@ -16,4 +16,7 @@ func main() {
 
 	fmt.Println(featuredHobbies)
 	// fmt.Println(highlightedHobbies)
+
+	highlightedHobbies := featuredHobbies[1:3]
+	fmt.Println(highlightedHobbies)
 }
