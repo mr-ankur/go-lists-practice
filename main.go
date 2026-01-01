@@ -6,6 +6,14 @@ func main() {
 	hobbies := []string{"Cricket", "Music"}
 
 	fmt.Println(hobbies)
+
+	hobbies[1] = "Travelling"
+
+	fmt.Println(hobbies)
+
+	hobbies = append(hobbies, "Music")
+
+	fmt.Println(hobbies)
 }
 
 // func main() {
