@@ -9,7 +9,5 @@ func main() {
 
 	fmt.Println(hobbies[0])
 
-	featuredHobbies := hobbies[1:3]
-
-	fmt.Println(featuredHobbies)
+	fmt.Println(hobbies[1:3])
 }
