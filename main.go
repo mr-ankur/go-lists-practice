@@ -13,9 +13,10 @@ func main() {
 
 	fmt.Println(products[0].title, products[1].title)
 
-	products = append(products, Product{id: "3", title: "Watch", price: 99.0})
+	products = append(products, Product{"3", "Watch", 99.0})
 
 	fmt.Println(products[0].title, products[1].title, products[2].title)
+	fmt.Println(products)
 }
 
 // func main() {
